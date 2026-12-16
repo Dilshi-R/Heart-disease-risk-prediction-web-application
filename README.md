@@ -9,3 +9,13 @@ This project demonstrates the integration of machine learning with a web applica
 Visit the website here:
 
 [**Heart Disease Risk Level Predictor – Live Website**](https://heart-disease-risk-prediction-web-xmei.onrender.com)
+
+## Screenshots
+
+### Patient Details Page
+
+![Patient Details Page](patient.png)
+
+### Prediction Results Page
+
+![Prediction Results Page](result.png)
