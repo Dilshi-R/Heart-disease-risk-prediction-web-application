@@ -25,13 +25,15 @@ def getresults():
 	smoke=float(result['smoke'])
 	bpm=float(result['bpm'])
 	diab=float(result['diab'])
-
 	test_data=np.array([gender,age,tc,hdl,smoke,bpm,diab]).reshape(1,-1)
 
 	prediction=model.predict(test_data)
+	
 
 	resultDict={"name":name,"risk":round(prediction[0][0],2)}
 
 	return render_template('patient_results.html',results=resultDict)
-
-app.run(debug=True)
+	
+if __name__=='main':
+	app.run(debug=True)
+	
